@@ -1,1 +1,1 @@
-Welcome to the browserPOSIX-discussion wiki!
+Contributions are welcome.
