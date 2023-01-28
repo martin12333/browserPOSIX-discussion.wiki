@@ -1,0 +1,1 @@
+https://github.com/WebAssembly/WASI/blob/main/phases/snapshot/docs.md#functions
